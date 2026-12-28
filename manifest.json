@@ -1,0 +1,32 @@
+{
+  "id": "./zpps_mahagaon_app.html",
+  "name": "जिल्हा परिषद प्राथमिक शाळा महागाव — CCE M25 मूल्यमापन प्रणाली",
+  "short_name": "ZPPS महागाव CCE",
+  "description": "ZPPS Mahagaon Official Maharashtra CCE M25 Assessment Workbook (Classes 1st to 5th) with Offline Storage and A4 Printable Sheets",
+  "start_url": "./zpps_mahagaon_app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#312e81",
+  "lang": "mr-IN",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23312e81'/%3E%3Crect x='14' y='14' width='164' height='164' rx='30' fill='none' stroke='%23fbbf24' stroke-width='6'/%3E%3Ctext x='96' y='92' text-anchor='middle' font-family='sans-serif' font-size='56' font-weight='800' fill='%23fbbf24'%3ECCE%3C/text%3E%3Ctext x='96' y='138' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3EZPPS%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='104' fill='%23312e81'/%3E%3Crect x='36' y='36' width='440' height='440' rx='80' fill='none' stroke='%23fbbf24' stroke-width='16'/%3E%3Ctext x='256' y='246' text-anchor='middle' font-family='sans-serif' font-size='150' font-weight='800' fill='%23fbbf24'%3ECCE%3C/text%3E%3Ctext x='256' y='366' text-anchor='middle' font-family='sans-serif' font-size='70' font-weight='700' fill='%23ffffff'%3EZPPS%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
